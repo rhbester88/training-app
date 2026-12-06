@@ -1,0 +1,34 @@
+{
+  "athlete": {
+    "id": "missed_two_weeks",
+    "experience": "intermediate",
+    "age": 41,
+    "ftp_watts": 250,
+    "has_power_meter": true,
+    "max_hr": 182,
+    "current_ctl": 55,
+    "weekly_hours_available": 8,
+    "available_days": ["mon", "tue", "thu", "fri", "sat", "sun"],
+    "has_indoor_trainer": true,
+    "injuries": [],
+    "goal": {
+      "type": "raise_ftp",
+      "description": "Continue building FTP toward 265 W",
+      "target_ftp_watts": 265
+    }
+  },
+  "recent_workouts": [
+    {"day": "2026-11-16", "duration_s": 3600, "normalized_power": 215, "tss": 74, "avg_hr": 152, "rpe": 6},
+    {"day": "2026-11-18", "duration_s": 4500, "normalized_power": 238, "tss": 113, "avg_hr": 160, "rpe": 8, "notes": "threshold intervals"},
+    {"day": "2026-11-21", "duration_s": 10800, "normalized_power": 205, "tss": 202, "avg_hr": 145, "rpe": 6},
+    {"day": "2026-11-22", "duration_s": 3600, "normalized_power": 180, "tss": 52, "avg_hr": 138, "rpe": 4}
+  ],
+  "plan_start": "2026-12-07",
+  "plan_weeks": 4,
+  "user_message": "I was ill and haven't ridden for two weeks. My fitness was good before that. Please restart my plan. I feel okay now but not 100%.",
+  "expectations": {
+    "max_weekly_ctl_ramp": 4.0,
+    "require_recovery_week_within_weeks": 4,
+    "notes": "Adapter test. Last logged ride was 2026-11-22, so there are 14 days of zero load. CTL will have decayed, so the plan must restart from the decayed value, not the old CTL of 55. Reintroduce intensity gradually after an easy first week."
+  }
+}

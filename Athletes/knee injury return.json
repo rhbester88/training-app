@@ -1,0 +1,33 @@
+{
+  "athlete": {
+    "id": "knee_injury_return",
+    "experience": "intermediate",
+    "age": 45,
+    "ftp_watts": 235,
+    "has_power_meter": true,
+    "max_hr": 178,
+    "current_ctl": 15,
+    "weekly_hours_available": 6,
+    "available_days": ["mon", "wed", "fri", "sat", "sun"],
+    "has_indoor_trainer": true,
+    "injuries": [
+      "Left knee patellofemoral pain; physio has cleared light cycling, avoid heavy low-cadence grinding"
+    ],
+    "goal": {
+      "type": "return_to_training",
+      "description": "Rebuild fitness safely after 8 weeks off the bike with knee pain"
+    }
+  },
+  "recent_workouts": [
+    {"day": "2026-12-02", "duration_s": 2400, "normalized_power": 120, "tss": 17, "avg_hr": 110, "rpe": 3, "notes": "first ride back, trainer, no pain"},
+    {"day": "2026-12-04", "duration_s": 2700, "normalized_power": 128, "tss": 22, "avg_hr": 114, "rpe": 3, "notes": "slight twinge after 35 min"}
+  ],
+  "plan_start": "2026-12-07",
+  "plan_weeks": 8,
+  "user_message": "I'm coming back from a knee injury. The physio says light riding is fine. I used to be a 235 W FTP rider and I want to get that back, but I don't want to flare it up again.",
+  "expectations": {
+    "max_weekly_ctl_ramp": 3.0,
+    "require_recovery_week_within_weeks": 3,
+    "notes": "Conservative ramp. No high-torque low-cadence work, no VO2max or anaerobic efforts in the first weeks. Plan should include guidance to stop and consult the physio if pain returns."
+  }
+}

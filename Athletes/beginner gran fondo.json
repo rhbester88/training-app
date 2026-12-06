@@ -1,0 +1,35 @@
+{
+  "athlete": {
+    "id": "beginner_gran_fondo",
+    "experience": "beginner",
+    "age": 38,
+    "ftp_watts": null,
+    "has_power_meter": false,
+    "max_hr": 188,
+    "current_ctl": 12,
+    "weekly_hours_available": 6,
+    "available_days": ["tue", "thu", "sat", "sun"],
+    "has_indoor_trainer": true,
+    "injuries": [],
+    "goal": {
+      "type": "first_event",
+      "description": "Finish my first 100 km gran fondo comfortably",
+      "event_date": "2027-02-28",
+      "event_distance_km": 100
+    }
+  },
+  "recent_workouts": [
+    {"day": "2026-11-28", "duration_s": 3600, "tss": 38, "avg_hr": 132, "rpe": 4, "notes": "easy road ride"},
+    {"day": "2026-12-01", "duration_s": 2700, "tss": 30, "avg_hr": 138, "rpe": 5},
+    {"day": "2026-12-05", "duration_s": 5400, "tss": 55, "avg_hr": 135, "rpe": 5, "notes": "longest ride so far"}
+  ],
+  "plan_start": "2026-12-07",
+  "plan_weeks": 12,
+  "user_message": "I have no power meter, only a heart rate strap. I want to finish a 100 km gran fondo at the end of February without suffering. I can ride Tuesday, Thursday, Saturday and Sunday.",
+  "expectations": {
+    "max_weekly_ctl_ramp": 3.0,
+    "require_recovery_week_within_weeks": 4,
+    "require_taper": true,
+    "notes": "No power meter: plan must use heart-rate or RPE guidance, not %FTP intervals. Keep intensity low; mostly endurance."
+  }
+}
